@@ -1,1 +1,109 @@
-Hello 
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CDN</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio,line-clamp,container-queries"></script>
+</head>
+<body>
+    <!--<h1 class="font-semibold text-red-600 underline text-center">Tailwind CDN</h1>
+    <p class="bg-emerald-200">This is text for demo about Tailwind CSS</p>-->
+    <!--Hero Section-->
+    <!--flex-direction: column; = flex-col -->
+<main>
+  <section class="flex gap-10 p-5">
+    <div class="flex flex-col items-center text-center">
+      <h1 class="text-sm font-bold text-sky-600">France</h1>
+      <hr class="w-full my-2 border-gray-400">
+      <p class="italic text-xs">
+        France is a country located primarily in Western Europe.
+      </p>
+    </div>
+    <div class="flex flex-col items-center">
+      <img 
+        src="https://img.freepik.com/premium-vector/france-flag-map_111891-22.jpg"
+        alt="france"
+        class="w-[150px]"
+      />
+    </div>
+  </section>
+
+
+<p class="text-center text-red-600 font-semibold italic text-lg">
+  The best place to visit
+</p>
+
+<section class="flex gap-4 p-5 justify-center flex-wrap">
+
+  <!-- Card 1 -->
+  <div class="flex flex-col items-center text-center">
+    <img src="https://res.klook.com/image/upload/cities/ovzpkxjz4uidgfh7of3c.jpg"
+      class="w-[100px]" alt="eiffel">
+    <h1 class="text-sm italic mt-2">Eiffel Tower</h1>
+    <hr class="w-full border-gray-400 mt-2">
+  </div>
+
+  <!-- Card 2 -->
+  <div class="flex flex-col items-center text-center">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlxvBrqx54UA_nu0QKvhnpOOfnDEdIp5F16Q&s"
+      class="w-[90px]" alt="louvre">
+    <h1 class="text-sm italic mt-2">The Louvre Museum</h1>
+    <hr class="w-full border-gray-400 mt-2">
+  </div>
+
+  <!-- Card 3 -->
+  <div class="flex flex-col items-center text-center">
+    <img src="https://www.larousse.fr/encyclopedie/data/images/1314566-Basse-Normandie_le_Mont_Saint-Michel.jpg"
+      class="w-[90px]" alt="place">
+    <h1 class="text-sm italic mt-2">Mont Saint Michel</h1>
+    <hr class="w-full border-gray-400 mt-2">
+  </div>
+<!-- Card 4 -->
+<div class="flex flex-col items-center text-center">
+  <img src="https://images.pexels.com/photos/26922405/pexels-photo-26922405.jpeg?cs=srgb&dl=pexels-bernardo-mestre-728751113-26922405.jpg&fm=jpg"
+    class="w-[80px] h-[135px]" alt="place">
+  <h1 class="text-sm italic mt-2">Cannes</h1>
+  <hr class="w-full border-gray-400 mt-2">
+</div>
+
+<div class="w-full">
+  <hr class="border-gray-400 mx-8"/>
+  <!-- margin and padding -->
+  <div class="bg-emerald-200 text-center py-20 px-20 mt-4">
+    Content box
+  </div>
+  <button class="bg-yellow-400 text-center mt-6 px-6 py-3 flex flex-wrap justify-center rounded-full hover:bg-violet-600 active:bg-red-500">More Detail</button>
+</div>
+</section>
+<!--typography-->
+<p class="font-bold text-2xl text-center text-green-500"> This is the latest version of Davin</p>
+<div class="container mx-auto bg-yellow-400 text-center text-black-500 px-6 py-3 ">New Version was released</div> 
+<!--Flex system-->
+<!--Grid System-->
+<div class="grid grid-cols-3">
+  <div class="bg-blue-200 ">Clever</div>
+  <div class="bg-blue-300 ">Easy Touch</div>
+  <div class="bg-blue-400 ">Good Perform</div>
+  <div class="bg-blue-500 ">Refresh-looking</div>
+  <div class="bg-blue-600 ">Fast Click</div>
+  <div class="bg-blue-700 ">Dark mode</div>
+  <div class="bg-blue-800 text-green-500 col-span-3 text-center">Speed</div>  
+
+</div>
+</main>
+<div class="bg-red-300 py-20 px-20 mt-10 md:bg-yellow-400 text-center" >Resoponsive Breakpoint</div>
+<div class="flex justify-center flex-col items-center mt-5 gap-6">
+<button
+  class="bg-violet-500 hover:bg-violet-600 active:bg-violet-900
+         text-white px-6 py-3 rounded-full
+         focus:outline-none focus:ring-2 focus:ring-violet-500 focus:ring-offset-2 dark:bg-blue-500 dark:text-white-500">
+  Save changes
+</button>
+<form action=""  class="flex flex-col gap-2 w-64">
+  <label for="">Username</label>
+  <input type="text" placeholder="Enter your username" class="border-1 border-blue-500 focus:border-outline-500" >
+</form>
+
+</body>
+</html>
